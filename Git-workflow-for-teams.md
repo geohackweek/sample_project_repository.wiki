@@ -10,10 +10,7 @@ $ git clone git@github.com:geohackweek/sample_project_repository.git
 $ cd <path_to_repository>  
 $ git checkout -b <branch_name> 
 ```
-
-Crank away and work ....  
-
-When it is time to commit some changes.
+Crank away and work!  When it is time to commit some changes.
 ```shell script
 $ git add .  
 $ git commit  
